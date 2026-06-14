@@ -1,0 +1,6 @@
+{
+  "name": "DDStudyHub",
+  "description": "An interactive, dark-violet themed educational platform offering study notes, video lectures, and practice questions with local progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
